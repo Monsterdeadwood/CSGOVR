@@ -1,9 +1,9 @@
 > [!IMPORTANT]
 > **CS:GO VR LAUNCHER**
 >
-> **[Download CS:GO VR Launcher 1.2.33](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-launcher-1.2.33/CSGO_VR_Launcher_1.2.33.exe)** · **[Release notes and manual package](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-launcher-1.2.33)**
+> **[Download CS:GO VR Launcher R71](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r71/CSGO_VR_Launcher_R71.exe)** · **[Release notes and manual package](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r71)**
 >
-> Opens directly in CS:GO. The launcher downloads the VR module once and keeps it for later launches.
+> The Windows launcher opens directly in CS:GO and includes the R71 mod.
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the CS:GO VR thread](https://discord.com/channels/747967102895390741/1561970983575887952)**
 
@@ -37,15 +37,17 @@ Pull a fresh magazine from your belt and seat it by hand, or pick up a dropped m
 
 The launcher lets you choose maps and modes, play with bots, host a local LAN room or join by IP. Set OpenXR resolution, FSR 1 and sharpening from the same interface.
 
+**R71 playtest.** The buy wheel stays anchored in the scene as you turn your head. The package includes the latest shoulder slots, hand and sleeve visuals, and Virtual Gripping.
+
 <a name="installation"></a>
 
 ## Installation
 
 1. Install [**CS:GO Legacy**](https://store.steampowered.com/app/4465480/) on Steam and connect your headset to your PC OpenXR runtime.
-2. Download and open [**CSGO_VR_Launcher_1.2.33.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-launcher-1.2.33/CSGO_VR_Launcher_1.2.33.exe). It opens directly in CS:GO and downloads the required VR module on first use.
+2. Download and open [**CSGO_VR_Launcher_R71.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r71/CSGO_VR_Launcher_R71.exe). The R71 mod is included. Select **Install** if prompted.
 3. Select the game folder containing **`csgo.exe`**, install the mod and choose **Play with Bots**.
 
-For manual installation, download the ZIP from [the release](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-launcher-1.2.33). **Put the archive next to `csgo.exe`.** Extract the whole folder there, keep it intact and run **`RUN.bat`** inside it.
+For manual installation, download the [R71 ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r71/CSGOVR_NOVA_R71_20261222.zip). **Put the archive next to `csgo.exe`.** Extract the whole folder there, keep it intact and run **`RUN.bat`** inside it.
 
 The other game icon opens Siege VR, which requires its own compatible game installation.
 
