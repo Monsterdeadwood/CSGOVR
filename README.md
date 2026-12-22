@@ -13,7 +13,7 @@
 
 ## Launcher
 
-[![CS:GO VR Launcher 1.2.33 showing bot matches, LAN, and OpenXR settings](assets/launcher/csgo-vr-launcher.jpg)](assets/launcher/csgo-vr-launcher.jpg)
+[![CS:GO VR Launcher R71 showing bot matches, LAN, and OpenXR settings](assets/launcher/csgo-vr-launcher-r71.jpg)](assets/launcher/csgo-vr-launcher-r71.jpg)
 
 Choose a bot match, host a LAN room or join by IP. Set per-eye resolution, antialiasing and FSR from the same window.
 
