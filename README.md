@@ -1,11 +1,13 @@
 > [!IMPORTANT]
-> **CS:GO VR LAUNCHER**
+> **CS:GO VR LAUNCHER · NOVA R84**
 >
-> **[Download CS:GO VR Launcher R71](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r71/CSGO_VR_Launcher_R71.exe)** · **[Release notes and manual package](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r71)**
+> **[Download CS:GO VR R84 — launcher and mod (.zip)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_R84.zip)** · **[R84 release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r84)**
 >
-> The Windows launcher opens directly in CS:GO and includes the R71 mod.
+> Extract the complete **CSGO_VR_R84** folder next to **csgo.exe** and open **RUN.bat**. The portable Windows launcher and mod are included.
 >
-> **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the CS:GO VR thread](https://discord.com/channels/747967102895390741/1561970983575887952)**
+> **Experimental public playtest.** Physical-headset acceptance and long-session stability still need testing.
+>
+> **[Join Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the CS:GO VR thread](https://discord.com/channels/747967102895390741/1561970983575887952)**
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="NOVA · Counter-Strike: Global Offensive (Legacy) VR" width="710">
@@ -15,13 +17,13 @@
 
 [![CS:GO VR Launcher R71 showing bot matches, LAN, and OpenXR settings](assets/launcher/csgo-vr-launcher-r71.jpg)](assets/launcher/csgo-vr-launcher-r71.jpg)
 
-Choose a bot match, host a LAN room or join by IP. Set per-eye resolution, antialiasing and FSR from the same window.
+Choose a bot match, host a room or join by IP. Set per-eye resolution, antialiasing, FSR and controller options from the launcher. The screenshot above shows the earlier R71 interface; open RUN.bat in the R84 package for the current portable launcher.
 
 <a name="features"></a>
 
 ## Features
 
-**6DoF head tracking · Left- or right-hand aiming · Two-handed weapons · Manual magazine reloads · Dual Berettas · Haptic recoil**
+**6DoF head tracking · Left- or right-hand aiming · Two-handed weapons · Optional manual magazine reloads · Dual Berettas · Haptic recoil**
 
 ### <img src="assets/feature-icons/fire.png" width="20" height="20" alt=""> Aim with either hand and steady your weapon with both
 
@@ -33,23 +35,23 @@ Each pistol follows its own tracked hand. Bring a supported optic up to your eye
 
 ### <img src="assets/feature-icons/inventory.png" width="20" height="20" alt=""> Reload with a magazine from your belt
 
-Pull a fresh magazine from your belt and seat it by hand, or pick up a dropped magazine in-game.
+Enable optional manual magazines in the launcher, pull a replacement from your belt and seat it by hand. Manual magazines are off by default; join mode uses native reload.
 
 The launcher lets you choose maps and modes, play with bots, host a local LAN room or join by IP. Set OpenXR resolution, FSR 1 and sharpening from the same interface.
 
-**R71 playtest.** The buy wheel stays anchored in the scene as you turn your head. The package includes the latest shoulder slots, hand and sleeve visuals, and Virtual Gripping.
+**R84 experimental playtest.** Includes scope-zoom, centred HUD and native flash/afterimage fixes, magazine ownership and reload continuity updates, shoulder/hip holsters and Virtual Grip. See the release notes and TESTED.json for the exact validation scope.
 
 <a name="installation"></a>
 
 ## Installation
 
 1. Install [**CS:GO Legacy**](https://store.steampowered.com/app/4465480/) on Steam and connect your headset to your PC OpenXR runtime.
-2. Download and open [**CSGO_VR_Launcher_R71.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r71/CSGO_VR_Launcher_R71.exe). The R71 mod is included. Select **Install** if prompted.
-3. Select the game folder containing **`csgo.exe`**, install the mod and choose **Play with Bots**.
+2. Download [**CSGO_VR_R84.zip**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_R84.zip). Extract the complete **CSGO_VR_R84** folder next to **csgo.exe** and keep its files together.
+3. Open **RUN.bat** for the included **CS:GO VR launcher**, then choose **Play with Bots**, **Host Game** or **Join by IP**.
 
-For manual installation, download the [R71 ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r71/CSGOVR_NOVA_R71_20261222.zip). **Put the archive next to `csgo.exe`.** Extract the whole folder there, keep it intact and run **`RUN.bat`** inside it.
+The launcher starts the game with **-insecure**. Use local play or servers that permit insecure clients. Keep the previous package in its own folder when updating.
 
-The other game icon opens Siege VR, which requires its own compatible game installation.
+Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r84) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
 
 <a name="screenshots"></a>
 
