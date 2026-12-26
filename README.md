@@ -1,9 +1,9 @@
 > [!IMPORTANT]
 > **CS:GO VR LAUNCHER · NOVA R84**
 >
-> **[Download CS:GO VR R84 — launcher and mod (.zip)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_R84.zip)** · **[R84 release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r84)**
+> **[Download CS:GO VR Launcher R84 (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_Launcher_R84.exe)** · **[R84 release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r84)**
 >
-> Extract the complete **CSGO_VR_R84** folder next to **csgo.exe** and open **RUN.bat**. The portable Windows launcher and mod are included.
+> Download the EXE and run it. It finds CS:GO Legacy in your Steam libraries, installs R84 and opens the launcher. **Siege VR Launcher 1.2.42 / R577 is also included:** click **SIEGE VR** to open it.
 >
 > **Experimental public playtest.** Physical-headset acceptance and long-session stability still need testing.
 >
@@ -15,9 +15,9 @@
 
 ## Launcher
 
-[![CS:GO VR Launcher R71 showing bot matches, LAN, and OpenXR settings](assets/launcher/csgo-vr-launcher-r71.jpg)](assets/launcher/csgo-vr-launcher-r71.jpg)
+[![CS:GO VR Launcher R84 with the Siege VR switch, bot matches, LAN and OpenXR settings](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_Launcher_R84.png)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_Launcher_R84.png)
 
-Choose a bot match, host a room or join by IP. Set per-eye resolution, antialiasing, FSR and controller options from the launcher. The screenshot above shows the earlier R71 interface; open RUN.bat in the R84 package for the current portable launcher.
+Choose a bot match, host a room or join by IP. Set per-eye resolution, antialiasing, FSR and controller options from the launcher. Open the included Siege launcher with the **SIEGE VR** button. The Siege launcher is embedded in the EXE; no separate launcher download is needed.
 
 <a name="features"></a>
 
@@ -46,8 +46,10 @@ The launcher lets you choose maps and modes, play with bots, host a local LAN ro
 ## Installation
 
 1. Install [**CS:GO Legacy**](https://store.steampowered.com/app/4465480/) on Steam and connect your headset to your PC OpenXR runtime.
-2. Download [**CSGO_VR_R84.zip**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_R84.zip). Extract the complete **CSGO_VR_R84** folder next to **csgo.exe** and keep its files together.
-3. Open **RUN.bat** for the included **CS:GO VR launcher**, then choose **Play with Bots**, **Host Game** or **Join by IP**.
+2. Download and run [**CSGO_VR_Launcher_R84.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_Launcher_R84.exe). It locates CS:GO Legacy automatically; if needed, select **csgo.exe** once.
+3. The EXE installs the complete R84 mod, verifies the files, creates a launcher shortcut and opens **CS:GO VR Launcher**. Choose **Play with Bots**, **Host Game** or **Join by IP**. Click **SIEGE VR** to open the included Siege launcher.
+
+For manual installation, [**CSGO_VR_R84.zip**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r84/CSGO_VR_R84.zip) remains available: extract its folder next to **csgo.exe** and open **RUN.bat**.
 
 The launcher starts the game with **-insecure**. Use local play or servers that permit insecure clients. Keep the previous package in its own folder when updating.
 
