@@ -1,11 +1,11 @@
 > [!IMPORTANT]
-> **CS:GO VR · PORTABLE LAUNCHER R85**
+> **CS:GO VR · PORTABLE LAUNCHER R89**
 >
-> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r85/CSGO_VR_Launcher_R85.exe)** · [Portable ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r85/CSGO_VR_R85.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r85)
+> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r89/CSGO_VR_Launcher_R89.exe)** · [Portable ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r89/CSGO_VR_R89.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r89)
 >
 > Run the EXE to open the launcher. It searches Steam libraries and remembers your chosen CS:GO Legacy folder. Use **Browse** if needed, select **csgo.exe** and play. Weather tools and their Python runtime are included.
 >
-> The **SIEGE VR** button opens the included Siege VR Launcher **1.2.48 / R592**.
+> **SIEGE VR → Get launcher** downloads the latest [Siege VR launcher](https://github.com/Monsterdeadwood/SiegeVR/releases/latest) to Downloads and verifies the file. Open it separately when ready.
 >
 > **Experimental public playtest.** Physical-headset acceptance and long-session stability still need testing.
 >
@@ -17,7 +17,7 @@
 
 ## Launcher
 
-[![CS:GO VR Portable Launcher R85 with the game-folder field and Browse button](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r85/CSGO_VR_Launcher_R85.png)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r85/CSGO_VR_Launcher_R85.png)
+[![CS:GO VR Portable Launcher R89 with the game-folder field and Browse button](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r89/CSGO_VR_Launcher_R89.png)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r89/CSGO_VR_Launcher_R89.png)
 
 The window and taskbar use the CS:GO icon and a separate Windows app identity.
 
@@ -25,7 +25,7 @@ Keep the EXE wherever you want. It opens the launcher directly, including when a
 
 **Required GitHub updates:** the launcher checks on startup and immediately before Play. If a new launcher or VR package is available, it downloads and verifies the update automatically, then restarts. Play stays blocked until the check and any required update succeed. If the check or download fails, use **Check updates / Retry**.
 
-Choose a bot match, host a room or join by IP. Set per-eye resolution, antialiasing, FSR and controller options from the launcher. The included **SIEGE VR** button opens Siege's own launcher.
+Choose a bot match, host a room, join by IP or open **Servers** to find compatible community servers. Set per-eye resolution, antialiasing, FSR and controller options from the launcher.
 
 <a name="features"></a>
 
@@ -47,24 +47,30 @@ Enable optional manual magazines in the launcher, pull a replacement from your b
 
 The launcher lets you choose maps and modes, play with bots, host a local LAN room or join by IP. Set OpenXR resolution, FSR 1 and sharpening from the same interface.
 
-**R85 experimental playtest.** Adds changing weather and a day/night cycle, room-anchored menus with adjustable size/distance, a right-chest knife draw, confirmed inventory handoff and a buy-wheel fallback. The weather playtest chooses a random start and a 3, 5, 10 or 20 minute day. Share the complete invite for synchronized weather and use R85 on both PCs. See the release notes, VALIDATION.md and TESTED.json for the exact test scope.
+**R89 playtest.** Health, armor, ammo and radar use a separate OpenXR panel that filters small movements and follows larger turns. The reticle stays in the game. The desktop mirror keeps the original HUD.
+
+- **Servers** lists compatible community games. Hold R3 for about 0.4 seconds, then release to open the number wheel. Select with the right stick, confirm with RT or cancel with B.
+- **Optics** engage when either eye lines up with a held scope. Click the left stick for the next zoom level.
+- **Weather & Time** lets you choose weather, sounds, starting hour and day length. Share the complete room invite with another R89 user for a synchronized clock.
+
+[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r89)
 
 <a name="installation"></a>
 
 ## Installation
 
 1. Install [**CS:GO Legacy**](https://store.steampowered.com/app/4465480/) on Steam and connect your headset to your PC OpenXR runtime.
-2. Open [**CSGO_VR_Launcher_R85.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r85/CSGO_VR_Launcher_R85.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
-3. Choose **Play with Bots**, **Host Game** or **Join by IP**, then launch your session. The selected folder is saved for the next run.
+2. Open [**CSGO_VR_Launcher_R89.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r89/CSGO_VR_Launcher_R89.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
+3. Choose **Bots**, **Host**, **Join by IP** or **Servers**, then launch your session. The selected folder is saved for the next run.
 
-For the [**portable ZIP**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r85/CSGO_VR_R85.zip), extract the whole **CSGO_VR_R85** folder anywhere and open **RUN.bat**. Choose the game folder in the same way.
+For the [**portable ZIP**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r89/CSGO_VR_R89.zip), extract the whole **CSGO_VR_R89** folder anywhere and open **RUN.bat**. Choose the game folder in the same way.
 
 The launcher starts the game with **-insecure**. Use local play or servers that permit insecure clients. Keep the previous package separately when updating.
 
 > [!WARNING]
 > **Your antivirus may flag the launcher or some mod files.**
 
-Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r85) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
+Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r89) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
 
 <a name="screenshots"></a>
 
