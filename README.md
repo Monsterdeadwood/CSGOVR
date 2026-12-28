@@ -1,13 +1,13 @@
 > [!IMPORTANT]
-> **CS:GO VR · PORTABLE LAUNCHER R91**
+> **CS:GO VR · PORTABLE LAUNCHER R94**
 >
-> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r91/CSGO_VR_Launcher_R91.exe)** · [Portable ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r91/CSGO_VR_R91.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r91)
+> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r94/CSGO_VR_Launcher_R94.exe)** · [Portable ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r94/CSGO_VR_R94.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r94)
 >
 > Run the EXE to open the launcher. It searches Steam libraries and remembers your chosen CS:GO Legacy folder. Use **Browse** if needed, select **csgo.exe** and play. Weather tools and their Python runtime are included.
 >
-> **SIEGE VR → Get launcher** downloads the latest [Siege VR launcher](https://github.com/Monsterdeadwood/SiegeVR/releases/latest) and verifies the file. The package also includes launcher 1.2.54 in `extras`.
+> **SIEGE VR → Get launcher** downloads the latest [Siege VR launcher](https://github.com/Monsterdeadwood/SiegeVR/releases/latest) and verifies the file. The package also includes launcher 1.2.57 in `extras`.
 >
-> **Experimental public playtest.** One short trigger press was missed during frame stalls in XR Sim. Physical headset feedback is welcome.
+> **Experimental public playtest.** In XR Sim, the first pistol grip took about 2.3 seconds and a brief Y press was missed during a stall. Physical headset feedback is welcome.
 >
 > **[Join Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the CS:GO VR thread](https://discord.com/channels/747967102895390741/1561970983575887952)**
 
@@ -17,7 +17,7 @@
 
 ## Launcher
 
-[![CS:GO VR Portable Launcher R91 with the game-folder field and Browse button](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r91/CSGO_VR_Launcher_R91.png)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r91/CSGO_VR_Launcher_R91.png)
+[![CS:GO VR Portable Launcher R94 with the game-folder field and Browse button](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r94/CSGO_VR_Launcher_R94.png)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r94/CSGO_VR_Launcher_R94.png)
 
 The window and taskbar use the CS:GO icon and a separate Windows app identity.
 
@@ -47,30 +47,32 @@ Enable optional manual magazines in the launcher, pull a replacement from your b
 
 The launcher lets you choose maps and modes, play with bots, host a local LAN room or join by IP. Set OpenXR resolution, FSR 1 and sharpening from the same interface.
 
-**R91 playtest.** Set HUD opacity from 0% to 100%. The default is 40%. Join mode now uses the trigger and direction of the hand holding the weapon and hides the fixed screen crosshair. The desktop mirror keeps the original HUD.
+**R94 playtest.** Join mode waits for a stable weapon selection after cycling. AWP zoom handles brief changes in the reported weapon state. For server menus, hold the right stick button, release it and select a number on the wheel. Press RT to confirm.
+
+**HUD opacity** ranges from 0% to 100% and starts at 40%. Join mode hides the fixed screen crosshair. The desktop mirror keeps the original HUD.
 
 - **Servers** lists community games. Use servers that allow modified clients. Hold R3 for about 0.4 seconds, then release to open the number wheel. Select with the right stick, confirm with RT or cancel with B.
 - **Optics** engage when either eye lines up with a held scope. Click the left stick for the next zoom level.
-- **Weather & Time** lets you choose weather, sounds, starting hour and day length. Share the complete room invite with another R91 user for a synchronized clock.
+- **Weather & Time** lets you choose weather, sounds, starting hour and day length. Share the complete room invite with another R94 user for a synchronized clock.
 
-[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r91)
+[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r94)
 
 <a name="installation"></a>
 
 ## Installation
 
 1. Install [**CS:GO Legacy**](https://store.steampowered.com/app/4465480/) on Steam and connect your headset to your PC OpenXR runtime.
-2. Open [**CSGO_VR_Launcher_R91.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r91/CSGO_VR_Launcher_R91.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
+2. Open [**CSGO_VR_Launcher_R94.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r94/CSGO_VR_Launcher_R94.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
 3. Choose **Bots**, **Host**, **Join by IP** or **Servers**, then launch your session. The selected folder is saved for the next run.
 
-For the [**portable ZIP**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r91/CSGO_VR_R91.zip), extract the whole **CSGO_VR_R91** folder anywhere and open **RUN.bat**. Choose the game folder in the same way.
+For the [**portable ZIP**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r94/CSGO_VR_R94.zip), extract the whole **CSGO_VR_R94** folder anywhere and open **RUN.bat**. Choose the game folder in the same way.
 
 The launcher starts the game with **-insecure**. Use local play or servers that permit insecure clients. Keep the previous package separately when updating.
 
 > [!WARNING]
 > **Your antivirus may flag the launcher or some mod files.**
 
-Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r91) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
+Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r94) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
 
 <a name="screenshots"></a>
 
