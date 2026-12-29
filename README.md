@@ -1,7 +1,7 @@
 > [!IMPORTANT]
-> **CS:GO VR · PORTABLE LAUNCHER R95**
+> **CS:GO VR · PORTABLE LAUNCHER R101**
 >
-> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r95/CSGO_VR_Launcher_R95.exe)** · [Portable ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r95/CSGO_VR_R95.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r95)
+> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r101/CSGO_VR_Launcher_R101.exe)** · [Mod package (ZIP)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r101/CSGO_VR_R101.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r101)
 >
 > Run the EXE to open the launcher. It searches Steam libraries and remembers your chosen CS:GO Legacy folder. Use **Browse** if needed, select **csgo.exe** and play. Weather tools and their Python runtime are included.
 >
@@ -17,7 +17,7 @@
 
 ## Launcher
 
-[![CS:GO VR Portable Launcher R95 with the game-folder field and Browse button](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r95/CSGO_VR_Launcher_R95.png)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r95/CSGO_VR_Launcher_R95.png)
+[![CS:GO VR Portable Launcher R101 with the game-folder field and Browse button](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r101/CSGO_VR_Launcher_R101.png)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r101/CSGO_VR_Launcher_R101.png)
 
 The window and taskbar use the CS:GO icon and a separate Windows app identity.
 
@@ -45,34 +45,44 @@ Each pistol follows its own tracked hand. Bring a supported optic up to your eye
 
 Enable optional manual magazines in the launcher, pull a replacement from your belt and seat it by hand. Manual magazines are off by default; join mode uses native reload.
 
-The launcher lets you choose maps and modes, play with bots, host a local LAN room or join by IP. Set OpenXR resolution, FSR 1 and sharpening from the same interface.
+### Switching weapons on servers
 
-**R95 playtest.** The launcher waits for a fresh stereo frame before confirming a spawn. On a slow connection, let the original request finish. A steady grip can settle sooner, and a short **Y** press can be recovered between frames while you hold the same item.
+The **right stick** is the default when joining through **Servers** or an Internet IP address. Move it up or down to switch weapons. Let it return to center between selections. Left and right still turn.
+
+For **physical holsters**, open **Controllers → Buttons**, enable **Body holsters on servers** and click **Save settings** before joining. On the next launch, use **Grip** at your right shoulder for your primary, right hip for your pistol, right chest for the knife or behind your left shoulder for C4. You must already have the item. Release Grip between draws. Local games, hosting and direct LAN games keep physical holsters.
+
+### Wrist radar, ammo and laser sight
+
+Raise your free wrist to check radar, cash, health and armor. The ammo counter beside the weapon turns orange at five rounds or fewer. **Servers** and **Join by IP** share a laser sight option. Local bot games and hosting have a separate switch. Check the rules of the server you join.
+
+### Playtest notes
+
+**R101 playtest.** Physical holster draws on live servers and physical headset testing are still open. When you report a problem, include your control layout and the item you tried to draw.
 
 **HUD opacity** ranges from 0% to 100% and starts at 40%. Join mode hides the fixed screen crosshair. The desktop mirror keeps the original HUD.
 
 - **Servers** lists community games. Use servers that allow modified clients. Hold R3 for about 0.4 seconds, then release to open the number wheel. Select with the right stick, confirm with RT or cancel with B.
 - **Optics** engage when either eye lines up with a held scope. Click the left stick for the next zoom level.
-- **Weather & Time** starts bot matches with random weather and a random hour by default. One day takes five minutes. Turn off either option independently. Switch both off to play the original map. Share the complete room invite with another R95 user to synchronize the clock.
+- **Weather & Time** starts bot matches with random weather and a random hour by default. One day takes five minutes. Turn off either option independently. Switch both off to play the original map. Share the complete room invite with a player on the same version to synchronize the clock.
 
-[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r95)
+[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r101)
 
 <a name="installation"></a>
 
 ## Installation
 
 1. Install [**CS:GO Legacy**](https://store.steampowered.com/app/4465480/) on Steam and connect your headset to your PC OpenXR runtime.
-2. Open [**CSGO_VR_Launcher_R95.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r95/CSGO_VR_Launcher_R95.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
+2. Open [**CSGO_VR_Launcher_R101.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r101/CSGO_VR_Launcher_R101.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
 3. Choose **Bots**, **Host**, **Join by IP** or **Servers**, then launch your session. The selected folder is saved for the next run.
 
-For the [**portable ZIP**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r95/CSGO_VR_R95.zip), extract the whole **CSGO_VR_R95** folder anywhere and open **RUN.bat**. Choose the game folder in the same way.
+The EXE already contains the mod. The [separate ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r101/CSGO_VR_R101.zip) is the update package used by the launcher. For a first install, download only the EXE.
 
 The launcher starts the game with **-insecure**. Use local play or servers that permit insecure clients. Keep the previous package separately when updating.
 
 > [!WARNING]
 > **Your antivirus may flag the launcher or some mod files.**
 
-Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r95) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
+Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r101) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
 
 <a name="screenshots"></a>
 
