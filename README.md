@@ -1,13 +1,13 @@
 > [!IMPORTANT]
-> **CS:GO VR · PORTABLE LAUNCHER R103**
+> **CS:GO VR · PORTABLE LAUNCHER R107**
 >
-> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r103/CSGO_VR_Launcher_R103.exe)** · [Mod package (ZIP)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r103/CSGO_VR_R103.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r103)
+> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_Launcher_R107.exe)** · [Mod package (ZIP)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_R107.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r107)
 >
 > Run the EXE to open the launcher. It searches Steam libraries and remembers your chosen CS:GO Legacy folder. Use **Browse** if needed, select **csgo.exe** and play. Weather tools and their Python runtime are included.
 >
 > **SIEGE VR → Get launcher** downloads the latest [Siege VR launcher](https://github.com/Monsterdeadwood/SiegeVR/releases/latest) and verifies the file. The package also includes launcher 1.2.57 in `extras`.
 >
-> **R103 playtest.** The wrist and weapon panels stay attached during ordered stereo rendering. The dedicated server returned an error on shutdown in three private LAN tests. See [test notes](https://github.com/Monsterdeadwood/CSGOVR/releases/latest) for the outstanding issues.
+> **R107 playtest.** To open settings, relax both grips and triggers and look at your right forearm near the elbow. Hold your left index finger on the arrow until you feel a short pulse, then slide toward your wrist. Press **B** to close. [Test results and known issues](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r107).
 >
 > **[Join Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the CS:GO VR thread](https://discord.com/channels/747967102895390741/1561970983575887952)**
 
@@ -57,7 +57,7 @@ Raise your free wrist to check radar, cash, health and armor. The ammo counter b
 
 ### Playtest notes
 
-**R103 playtest.** Physical holster draws on live servers and physical headset testing are still open. When you report a problem, include your control layout and the item you tried to draw.
+**R107 playtest.** The forearm gesture was checked in two local Dust II sessions with simulated tracking. Physical headset testing and live server holster checks are still open. Please include your headset, control layout and the action you tried in any report.
 
 **HUD opacity** ranges from 0% to 100% and starts at 40%. Join mode hides the fixed screen crosshair. The desktop mirror keeps the original HUD.
 
@@ -65,24 +65,24 @@ Raise your free wrist to check radar, cash, health and armor. The ammo counter b
 - **Optics** engage when either eye lines up with a held scope. Click the left stick for the next zoom level.
 - **Weather & Time** starts bot matches with random weather and a random hour by default. One day takes five minutes. Turn off either option independently. Switch both off to play the original map. Share the complete room invite with a player on the same version to synchronize the clock.
 
-[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r103)
+[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r107)
 
 <a name="installation"></a>
 
 ## Installation
 
 1. Install [**CS:GO Legacy**](https://store.steampowered.com/app/4465480/) on Steam and connect your headset to your PC OpenXR runtime.
-2. Open [**CSGO_VR_Launcher_R103.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r103/CSGO_VR_Launcher_R103.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
+2. Open [**CSGO_VR_Launcher_R107.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_Launcher_R107.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
 3. Choose **Bots**, **Host**, **Join by IP** or **Servers**, then launch your session. The selected folder is saved for the next run.
 
-The EXE already contains the mod. The [separate ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r103/CSGO_VR_R103.zip) is the update package used by the launcher. For a first install, download only the EXE.
+The EXE already contains the mod. The [separate ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_R107.zip) is the update package used by the launcher. For a first install, download only the EXE.
 
 The launcher starts the game with **-insecure**. Use local play or servers that permit insecure clients. Keep the previous package separately when updating.
 
 > [!WARNING]
 > **Your antivirus may flag the launcher or some mod files.**
 
-Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r103) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
+Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r107) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
 
 <a name="screenshots"></a>
 
