@@ -1,0 +1,115 @@
+name: Publish CS GO VR R109
+on:
+  push:
+    branches: [publish-csgo-r109-acdb3cff]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'Monsterdeadwood/CSGOVR' && github.ref == 'refs/heads/publish-csgo-r109-acdb3cff'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Validate the six files for CS GO VR R109
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import urllib.request, hashlib
+          def download(url, filename, size, digest, mime):
+              req = urllib.request.Request(url,headers={'User-Agent':'CSGOVR-publish','Accept':mime})
+              with urllib.request.urlopen(req,timeout=90) as r:
+                  content = r.read(size+1)
+              assert len(content) == size and hashlib.sha256(content).hexdigest() == digest, filename
+              Path(filename).write_bytes(content)
+          download('https://api.github.com/repos/Monsterdeadwood/CSGOVR/git/blobs/431d9d7483b2929864d5aebb6b2a6036d39f7ef4', 'transport.zip', 2424079, 'f1599b16ac8bee81987353184dabd93514439747f5d9ad63d8aa4a25b35cc070', 'application/vnd.github.raw+json')
+          download('https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_R107.zip', 'CSGO_VR_R107.zip', 50825366, '1ef61935460af396312ea2a01cad4966276de8295165810cee738fbe6b230a84', 'application/octet-stream')
+          Path('checks.json').write_text('''{
+            "CSGO_VR_Launcher_R109.exe": {
+              "sha256": "acdb3cff3ad070a8f26b5025eb3dfa097a960d3402f1e1bc7179d4cc2e229ca8",
+              "bytes": 50858496
+            },
+            "CSGO_VR_R109.zip": {
+              "sha256": "25cf90e4d90d6f2554ef4937b155880f119a4fc8a8500298e8773d725d5bd2b2",
+              "bytes": 50820005
+            },
+            "UPDATE.json": {
+              "sha256": "449e9e65cc5c62c144d09389a070f586fd4ba9d14262da58f9dc09c954e553c7",
+              "bytes": 665
+            },
+            "TESTED.json": {
+              "sha256": "6f37de3d554434fd3c7481524242c74714fc593e74c86fbc6c88b355ebe76f58",
+              "bytes": 782
+            },
+            "VALIDATION.md": {
+              "sha256": "0e0cc94505fece63412cc4c4afc29b80a0a44c006b132f848fb2b3f0dcf10fd6",
+              "bytes": 207
+            },
+            "SHA256SUMS.txt": {
+              "sha256": "39832ca48f177bd890d08569ffe020ae441269aee451fb5318bd1c5ed4d9fd83",
+              "bytes": 411
+            }
+          }''')
+          from pathlib import Path
+          import zipfile, json, hashlib
+          old = Path('CSGO_VR_R107.zip').read_bytes()
+          files = json.loads(Path('checks.json').read_text())
+          with zipfile.ZipFile('transport.zip') as archive:
+              data = archive.read('new-bytes.bin')
+              exe = bytearray()
+              at = 0
+              for new_length, offset, length in json.loads(archive.read('layout.json')):
+                  exe.extend(data[at:at+new_length])
+                  at += new_length
+                  exe.extend(old[offset:offset+length])
+              exe.extend(data[at:])
+              for name, info in files.items():
+                  if name == 'CSGO_VR_Launcher_R109.exe':
+                      content = exe
+                  elif name == 'CSGO_VR_R109.zip':
+                      content = exe[10468:10468+50820005]
+                  else:
+                      content = archive.read(name)
+                  assert len(content) == info['bytes'] and hashlib.sha256(content).hexdigest() == info['sha256'], name
+                  Path(name).write_bytes(content)
+                  print('Verified', name, len(content))
+          PY
+          sha256sum --check SHA256SUMS.txt
+      - name: Publish after verifying the draft and all six attachments
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs')
+            const crypto = require('crypto')
+            const repo = context.repo
+            const api = github.rest.repos
+            const tag = 'csgo-vr-r109'
+            const target = 'a1b3082df1e3d39bb30a4b321a5b3e47968adff7'
+            const {data: main} = await api.getBranch({...repo,branch:'main'})
+            if (main.commit.sha !== target || context.payload.repository.id !== 1344063418) throw Error('Unexpected repository state')
+            const current = async () => (await api.getLatestRelease(repo)).data.tag_name
+            if (await current() !== 'csgo-vr-r107') throw Error('Latest release changed')
+            const files = JSON.parse(fs.readFileSync('checks.json','utf8'))
+            const releases = await github.paginate(api.listReleases,{...repo,per_page:100})
+            if (releases.some(r=>r.tag_name===tag)) throw Error('Release already exists')
+            const spec = { ...repo,tag_name:tag,target_commitish:target,name:'CS:GO VR · R109 · Two-handed aiming and wrist controls',body:"**[Download CS:GO VR Launcher R109 for Windows](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r109/CSGO_VR_Launcher_R109.exe)** · [Mod package for the updater](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r109/CSGO_VR_R109.zip)\n\nRun the EXE directly. It includes the VR mod and looks for **CS:GO Legacy** in your Steam libraries. If the launcher asks for a path, choose **Browse** and select `csgo.exe`. Connect your PC VR headset and start **Play with Bots**.\n\n### What's new since R107\n\n- **Two-handed aiming.** In Auto mode, rest your support hand on the fore-end to steady recoil. Squeeze Grip to steer a supported long gun with both hands. Pistols follow your main hand.\n- **Adjust each hand in game.** Press **X** to cycle wrist pages. On **Hands**, press **Y** to switch hands. The right stick adjusts position in 2 mm steps and rotation in 1° steps. You can reset either hand separately. Adjustments last for the current session.\n- **Change the bot count from your wrist.** In a local bot match, select the bot row, push left to remove one or right to add one, then press **A** twice within 2.2 seconds to confirm.\n- **Local weather and lighting.** Source controls the sky, fog, precipitation and sun shadows. Both eyes now use the same lighting sample for each frame.\n\nTo open the controls, relax both grips and triggers and look at your right forearm near the elbow. Hold your left index finger on the arrow until you feel a pulse, then slide toward your wrist. Press **B** to close.\n\n### Playtest notes\n\nAfter packaging, we tested the release EXE in a local Dust II match with simulated OpenXR controllers. The AK followed the support hand, the shot direction changed with it, and we adjusted both hands and added and removed bots. The attached validation files describe the earlier packaging checks.\n\nChanging the bot count caused a pause of about five seconds in one earlier test. It did not recur in the final run. Physical headset use and online play still need confirmation for R109. Earlier LAN shutdown, bot restart and team selection issues are still open.\n\n[CS:GO VR on Discord](https://discord.com/channels/747967102895390741/1561970983575887952) · [Join Flat2VR](https://discord.gg/P4q9zt7ek) · [Report an issue](https://github.com/Monsterdeadwood/CSGOVR/issues)\n\n> [!WARNING]\n> **Your antivirus may flag the VR launcher or its components.** Download only from this project's official GitHub releases. Review any warning before running the file.",draft:true,prerelease:false,make_latest:'false'}
+            const {data:draft} = await api.createRelease(spec)
+            const rid = { ...repo,release_id:draft.id }
+            core.info('Draft '+draft.id)
+            for(const [name,info] of Object.entries(files)){
+              const data = fs.readFileSync(name)
+              if(data.length!==info.bytes || crypto.createHash('sha256').update(data).digest('hex')!==info.sha256) throw Error('Local mismatch '+name)
+              await api.uploadReleaseAsset({...rid,name,data,headers:{'content-type':'application/octet-stream','content-length':data.length}})
+              core.info('Uploaded '+name)
+            }
+            const {data:staged} = await api.getRelease(rid)
+            if (!staged.draft || staged.tag_name!==tag || staged.assets.length!==6 || Object.keys(files).length!==6) throw Error('Unexpected draft')
+            for(const [name,info] of Object.entries(files)){
+              const a = staged.assets.find(x=>x.name===name)
+              if(!a || a.state!=='uploaded' || a.size!==info.bytes || a.digest!=='sha256:'+info.sha256) throw Error('Attachment mismatch '+name)
+            }
+            if (await current() !== 'csgo-vr-r107') throw Error('Latest release changed before publication')
+            const {data:published} = await api.updateRelease({...rid,draft:false,prerelease:false,make_latest:'true'})
+            if (published.draft || published.prerelease || await current() !== tag) throw Error('Check public status')
+            core.info(published.html_url)
