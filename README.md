@@ -1,13 +1,13 @@
 > [!IMPORTANT]
-> **CS:GO VR · PORTABLE LAUNCHER R107**
+> **CS:GO VR · PORTABLE LAUNCHER R109**
 >
-> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_Launcher_R107.exe)** · [Mod package (ZIP)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_R107.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r107)
+> **[Download CS:GO VR Launcher (.exe)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r109/CSGO_VR_Launcher_R109.exe)** · [Mod package (ZIP)](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r109/CSGO_VR_R109.zip) · [Release notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r109)
 >
 > Run the EXE to open the launcher. It searches Steam libraries and remembers your chosen CS:GO Legacy folder. Use **Browse** if needed, select **csgo.exe** and play. Weather tools and their Python runtime are included.
 >
 > **SIEGE VR → Get launcher** downloads the latest [Siege VR launcher](https://github.com/Monsterdeadwood/SiegeVR/releases/latest) and verifies the file. The package also includes launcher 1.2.57 in `extras`.
 >
-> **R107 playtest.** To open settings, relax both grips and triggers and look at your right forearm near the elbow. Hold your left index finger on the arrow until you feel a short pulse, then slide toward your wrist. Press **B** to close. [Test results and known issues](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r107).
+> **New in R109.** Steer a long gun with both hands, adjust each hand from the wrist menu and change the bot count during a local match. [Controls and playtest notes](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r109).
 >
 > **[Join Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the CS:GO VR thread](https://discord.com/channels/747967102895390741/1561970983575887952)**
 
@@ -35,7 +35,7 @@ Choose a bot match, host a room, join by IP or open **Servers** to find compatib
 
 ### <img src="assets/feature-icons/fire.png" width="20" height="20" alt=""> Aim with either hand and steady your weapon with both
 
-Choose your weapon hand, grip the front of the weapon with your other hand and aim it yourself. Shots kick the weapon and vibrate your controller.
+Choose your weapon hand. In **Auto** mode, resting the other hand on the fore-end steadies recoil. Squeeze **Grip** there to aim supported long guns with both hands. Pistols follow your main hand.
 
 ### <img src="assets/feature-icons/aim.png" width="20" height="20" alt=""> Aim each Dual Beretta independently and use the original optics
 
@@ -51,13 +51,20 @@ The **right stick** is the default when joining through **Servers** or an Intern
 
 For **physical holsters**, open **Controllers → Buttons**, enable **Body holsters on servers** and click **Save settings** before joining. On the next launch, use **Grip** at your right shoulder for your primary, right hip for your pistol, right chest for the knife or behind your left shoulder for C4. You must already have the item. Release Grip between draws. Local games, hosting and direct LAN games keep physical holsters.
 
+### Adjust your hands and bots from your wrist
+
+Relax both grips and triggers and look at your right forearm near the elbow. Hold your left index finger on the arrow until you feel a short pulse, then slide toward your wrist. Press **X** to change pages and **B** to close.
+
+- **Hands** — press **Y** to pick the hand to adjust. Use the right stick for 2 mm or 1° steps. Reset either hand independently. The launcher keeps your defaults for the next session.
+- **Play with Bots** — select the bot row. Push left to remove one bot or right to add one. Press **A** twice within 2.2 seconds to confirm.
+
 ### Wrist radar, ammo and laser sight
 
 Raise your free wrist to check radar, cash, health and armor. The ammo counter beside the weapon turns orange at five rounds or fewer. **Servers** and **Join by IP** share a laser sight option. Local bot games and hosting have a separate switch. Check the rules of the server you join.
 
 ### Playtest notes
 
-**R107 playtest.** The forearm gesture was checked in two local Dust II sessions with simulated tracking. Physical headset testing and live server holster checks are still open. Please include your headset, control layout and the action you tried in any report.
+**R109 playtest.** We tested two-handed AK aiming, hand adjustments and bot controls in a local Dust II match using simulated OpenXR controllers. One earlier test paused for about five seconds when removing a bot. The final run finished without that pause. Physical headset and online checks are still open. Please include your headset, control layout and the action you tried in any report.
 
 **HUD opacity** ranges from 0% to 100% and starts at 40%. Join mode hides the fixed screen crosshair. The desktop mirror keeps the original HUD.
 
@@ -65,24 +72,24 @@ Raise your free wrist to check radar, cash, health and armor. The ammo counter b
 - **Optics** engage when either eye lines up with a held scope. Click the left stick for the next zoom level.
 - **Weather & Time** starts bot matches with random weather and a random hour by default. One day takes five minutes. Turn off either option independently. Switch both off to play the original map. Share the complete room invite with a player on the same version to synchronize the clock.
 
-[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r107)
+[Release notes and test limits](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r109)
 
 <a name="installation"></a>
 
 ## Installation
 
 1. Install [**CS:GO Legacy**](https://store.steampowered.com/app/4465480/) on Steam and connect your headset to your PC OpenXR runtime.
-2. Open [**CSGO_VR_Launcher_R107.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_Launcher_R107.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
+2. Open [**CSGO_VR_Launcher_R109.exe**](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r109/CSGO_VR_Launcher_R109.exe). Steam detection runs first. If needed, choose **Browse** and select **csgo.exe**, or paste its folder path and choose **Use folder**.
 3. Choose **Bots**, **Host**, **Join by IP** or **Servers**, then launch your session. The selected folder is saved for the next run.
 
-The EXE already contains the mod. The [separate ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r107/CSGO_VR_R107.zip) is the update package used by the launcher. For a first install, download only the EXE.
+The EXE already contains the mod. The [separate ZIP](https://github.com/Monsterdeadwood/CSGOVR/releases/download/csgo-vr-r109/CSGO_VR_R109.zip) is the update package used by the launcher. For a first install, download only the EXE.
 
 The launcher starts the game with **-insecure**. Use local play or servers that permit insecure clients. Keep the previous package separately when updating.
 
 > [!WARNING]
 > **Your antivirus may flag the launcher or some mod files.**
 
-Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r107) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
+Use the launcher to collect a **REPORTS** ZIP when reporting a problem. [Release notes and checksums](https://github.com/Monsterdeadwood/CSGOVR/releases/tag/csgo-vr-r109) · [Earlier releases](https://github.com/Monsterdeadwood/CSGOVR/releases).
 
 <a name="screenshots"></a>
 
